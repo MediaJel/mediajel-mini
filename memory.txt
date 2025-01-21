@@ -1,0 +1,253 @@
+user: I want to create a campaign
+assistant: Sure, I can help with that. Could you please provide the following details for the campaign?
+
+1. Name of the campaign
+2. Description of the campaign
+3. Start date of the campaign (in ISO format: YYYY-MM-DD)
+4. End date of the campaign (in ISO format: YYYY-MM-DD)
+5. Budget for the campaign
+user: I want the name of the campaign to be buns, add a description that says i want to raise awareness for buns, start date of the campaign is tomorrow set the end date to be next month, i'm planning to just add 50 bucks as budget
+assistant: [object ToolMessage]
+assistant: Great! Your campaign named "buns" has been created successfully. It will start tomorrow and end next month. The budget for this campaign is $50. The main goal of this campaign is to raise awareness for buns. 
+
+Remember, a successful marketing campaign requires a well-defined target audience, a clear message, and a strong call to action. Make sure to monitor the campaign's performance regularly and adjust your strategies as needed.
+user: can you give me information about my buns campaign
+assistant: [object ToolMessage]
+assistant: Here are the details of your "buns" campaign:
+
+- Name: buns
+- Description: I want to raise awareness for buns
+- Start Date: April 2, 2022
+- End Date: May 2, 2022
+- Budget: $50
+- Status: Active
+
+This campaign is designed to raise awareness for buns. It started on April 2, 2022, and will end on May 2, 2022. The budget allocated for this campaign is $50. 
+
+Remember to keep track of your campaign's progress and make necessary adjustments to ensure its success.
+user: can you puase my campaign
+assistant: [object ToolMessage]
+assistant: Your "buns" campaign has been successfully paused. Remember, while your campaign is paused, it won't generate any new impressions or results, but you can resume it at any time. Let me know if there's anything else you need help with.
+user: ok, can you get my campaign status again?
+assistant: [object ToolMessage]
+assistant: Here are the updated details of your "buns" campaign:
+
+- Name: buns
+- Description: I want to raise awareness for buns
+- Start Date: April 2, 2022
+- End Date: May 2, 2022
+- Budget: $50
+- Status: Paused
+
+Your campaign is currently paused. You can resume it at any time. Let me know if there's anything else you need help with.
+user: I want to create an audience for the buns campaign
+assistant: Sure, I can help with that. Could you please provide the following details for the audience?
+
+1. Name of the audience
+2. Description of the audience
+3. Age range of the audience
+4. Gender of the audience
+5. Interests of the audience (please provide a list)
+user: Name of the audience is "teenagers as single moms", the description is just single moms, i want the age range to be 18+
+assistant: Sure, I can help with that. However, I also need to know the gender and interests of your audience. Could you please provide these details?
+user: ok, i want them to be females and interested in hockey
+assistant: [object ToolMessage]
+assistant: Great! Your audience named "teenagers as single moms" has been created successfully. This audience consists of single moms who are 18 years old or older, identify as female, and have an interest in hockey. 
+
+Remember, understanding your audience is key to creating effective marketing campaigns. Tailor your messages to resonate with this specific audience to increase engagement and conversion rates. Let me know if there's anything else you need help with.
+user: can you add that audience to my buns campaign
+assistant: I'm sorry for the confusion, but in the current system, we don't have a direct function to add an audience to a campaign. However, you can use the audience details when setting up your campaign targeting in the platform where you're running your campaign (like Facebook Ads Manager, Google Ads, etc.). 
+
+Here are the details of your audience:
+
+- Name: teenagers as single moms
+- Description: single moms
+- Age Range: 18+
+- Gender: Female
+- Interests: Hockey
+
+Use these details to set up your campaign targeting. If you need further assistance, feel free to ask.
+user: I want to create a campaign
+assistant: Sure, I can help you with that. Could you please provide the following details for the campaign?
+
+1. Name of the campaign
+2. Description of the campaign
+3. Start date of the campaign (ISO string format: YYYY-MM-DD)
+4. End date of the campaign (ISO string format: YYYY-MM-DD)
+5. Budget for the campaign
+user: I want the name of the Campaign to be "Pride month", the description of the campiagn is to raise awareness for LGBTQ+ community. I want the campaign to start tomorrow, and I want the campaign to end on the end of the month and I want to set the budget as 50
+assistant: [object ToolMessage]
+assistant: Great! Your campaign "Pride month" has been created successfully. It will start tomorrow and end at the end of the month. The budget for this campaign is set to $50. 
+
+Now, you might want to define your target audience and geo-targeting settings for this campaign. Would you like to proceed with that?
+user: can you get me my campaign information
+assistant: [object ToolMessage]
+assistant: Here is the information for your campaign "Pride month":
+
+- Description: To raise awareness for the LGBTQ+ community
+- Start Date: June 2, 2022
+- End Date: June 30, 2022
+- Budget: $50
+- Status: Active
+
+Please let me know if you need any further information or if you want to make any changes.
+user: I want the campaign paused
+assistant: [object ToolMessage]
+assistant: Your campaign "Pride month" has been successfully updated to a "PAUSED" status. You can resume it anytime you want. Let me know if there's anything else you need help with.
+user: Ok, I want to create an audience
+assistant: Sure, I can help you with that. Could you please provide the following details for the audience?
+
+1. Name of the audience
+2. Description of the audience
+3. Age range of the audience
+4. Gender of the audience
+5. Interests of the audience (You can list multiple interests)
+user: set the name of the audience to be single mothers, description of the audience is single moms. Set the age range as 25+ 
+assistant: Sure, I can do that. However, I also need the gender and interests of the audience to create it. Could you please provide these details?
+user: Ok sorry about that, I want the gender to be female and intersted in smoking. 
+assistant: [object ToolMessage]
+assistant: Great! Your audience "Single Mothers" has been created successfully. The audience consists of single moms aged 25 and above who are interested in smoking. 
+
+Now, you might want to add this audience to your campaign or create a geo-target. Would you like to proceed with that?
+user: I want to assign the audience to my campaign
+assistant: [object ToolMessage]
+assistant: I'm sorry, but it seems there was an error in assigning the audience to your campaign. Let's try again. Could you please confirm the name of your campaign and the audience?
+user: the name of the campaign is Pride month, and the name of the audience is single mothers
+assistant: [object ToolMessage]
+assistant: I apologize for the inconvenience. It seems there's an issue with adding the audience to your campaign. Let me try again.
+user: the name of the campaign is "Pride month" and the audience is "Single Mothers"
+assistant: [object ToolMessage]
+assistant: I apologize for the inconvenience. It seems there's an issue with adding the audience to your campaign. Let me try again.
+user: what was the issue
+assistant: I apologize for the confusion. It seems there was a technical issue while trying to add the audience "Single Mothers" to your campaign "Pride month". I will try again to ensure the audience is added correctly. If the issue persists, it might be a system error and I would recommend trying again later.
+user: I want to create a test campaign, set all the fields as test values
+assistant: [object ToolMessage]
+assistant: I have created a test campaign for you with the following details:
+
+- Name: Test Campaign
+- Description: This is a test campaign
+- Start Date: January 1, 2022
+- End Date: December 31, 2022
+- Budget: $10,000
+- Status: Active
+
+Please note that these are test values and should be updated to reflect the actual details of your campaign.
+user: awesome! can you create a test audience
+assistant: [object ToolMessage]
+assistant: I have created a test audience for you with the following details:
+
+- Name: Test Audience
+- Description: This is a test audience
+- Age Range: 18-65
+- Gender: All
+- Interests: Test Interest
+
+Please note that these are test values and should be updated to reflect the actual details of your target audience.
+user: Can you add the audience to the campaign
+assistant: [object ToolMessage]
+assistant: I'm sorry, but it seems there was an error. The test audience could not be found. Let's try again.
+user: Add the audience "Test Audience" to the campaign "Test Campaign"
+assistant: [object ToolMessage]
+assistant: 
+user: Create a test audience and a test campaign
+assistant: [object ToolMessage]
+assistant: 
+user: Create a test campaign and a test campaign
+assistant: [object ToolMessage]
+assistant: 
+user: Create a test campaign
+assistant: [object ToolMessage]
+assistant: I have created a test campaign named "Test Campaign". Here are the details:
+
+- ID: cm6551wbn0000xzyopqhehg32
+- Description: This is a test campaign for demonstration purposes.
+- Start Date: January 1, 2022
+- End Date: December 31, 2022
+- Budget: $10,000
+- Status: Active
+- Created At: January 20, 2025
+- Updated At: January 20, 2025
+
+Please let me know if you need any changes or further assistance.
+user: Create a test audience
+assistant: [object ToolMessage]
+assistant: I have created a test audience named "Test Audience". Here are the details:
+
+- ID: cm65528y10001xzyoq35efx2j
+- Description: This is a test audience for demonstration purposes.
+- Age Range: 18-65
+- Gender: All
+- Interests: Technology, Marketing, Business
+
+Please let me know if you need any changes or further assistance.
+user: Connect or add the audience to the campaign
+assistant: [object ToolMessage]
+assistant: I'm sorry, but it seems there was an error. The audience "Test Audience" could not be found. Please ensure that the audience has been created correctly and try again. If you continue to experience issues, please let me know so I can assist you further.
+user: Create a test campaign
+assistant: [object ToolMessage]
+assistant: I have created a test campaign named "Test Campaign". Here are the details:
+
+- Description: This is a test campaign for demonstration purposes.
+- Start Date: January 1, 2022
+- End Date: December 31, 2022
+- Budget: $10,000
+- Status: Active
+
+Please let me know if you need any changes or further assistance.
+user: create a test geotarget
+assistant: [object ToolMessage]
+assistant: I have created a test geo-target named "Test Geo-Target". Here are the details:
+
+- Country: United States
+- State: California
+- City: Los Angeles
+- Postal Code: 90001
+
+Please let me know if you need any changes or further assistance.
+user: add the geotarget to the campaign
+assistant: [object ToolMessage]
+assistant: I have successfully added the geo-target "Test Geo-Target" to the campaign "Test Campaign". Now, the campaign will target the audience in Los Angeles, California, United States. Please let me know if you need any further assistance.
+user: I want to create a campaign
+assistant: Sure, I can help with that. Could you please provide the following details for the campaign?
+
+1. Name of the campaign
+2. Description of the campaign
+3. Start date of the campaign (ISO string format: YYYY-MM-DD)
+4. End date of the campaign (ISO string format: YYYY-MM-DD)
+5. Budget for the campaign
+user: I want the name of the campaign to be "Pride", set the description as raising awareness for the LGBTQ+ community I want the start date to be today and the end date to be next month.
+assistant: Great! And what would be the budget for this campaign?
+user: 100 is the budget
+assistant: [object ToolMessage]
+assistant: I have created the campaign "Pride" with a budget of $100. The campaign will start today and end next month. The purpose of this campaign is to raise awareness for the LGBTQ+ community.
+user: I would like to pause the campaign
+assistant: [object ToolMessage]
+assistant: I have updated the status of the "Pride" campaign to "PAUSED". You can resume it anytime you want.
+user: I want to create an audience now
+assistant: Sure, I can help with that. Could you please provide the following details for the audience?
+
+1. Name of the audience
+2. Description of the audience
+3. Age range of the audience
+4. Gender of the audience
+5. Interests of the audience
+user: I want the audience to be named "Single mothers" and set the description to be single moms in the area. Set the age range to be 25+ , set the gender to be female and I want them intersted in smoking
+assistant: [object ToolMessage]
+assistant: I have created the audience "Single mothers" with the description "Single moms in the area". The age range is set to 25+ and the gender is set to female. The interest is set to smoking.
+user: Can you add the audience to my campaign
+assistant: [object ToolMessage]
+assistant: I have successfully added the "Single mothers" audience to your "Pride" campaign. Now, your campaign will target this specific audience.
+user: I want to create a geotarget
+assistant: Sure, I can help with that. Could you please provide the following details for the geo-target?
+
+1. Name of the geo-target
+2. Country of the geo-target
+3. State of the geo-target
+4. City of the geo-target
+5. Postal code of the geo-target
+user: I want to set the name as "general people" , set the country as united state, set the state as wisconsin and set the city and postal code as any city and postal code in wisconsin
+assistant: [object ToolMessage]
+assistant: I have created the geo-target "general people" for the United States, specifically for the state of Wisconsin. The city is set to Madison with the postal code 53703.
+user: Associate the geotarget with the campaign
+assistant: [object ToolMessage]
+assistant: I have successfully added the geo-target "general people" to your "Pride" campaign. Now, your campaign will target this specific region.
