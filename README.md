@@ -157,3 +157,7 @@ MIT
 ## Support
 
 For support, please open an issue in the repository.
+
+---
+
+**More from MediaJel Engineering:** [Engineering Notes](https://mediajel.github.io/med-relations/) · [For agencies and channel partners](https://mediajel.github.io/channel-partner-landing/)
